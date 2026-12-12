@@ -146,6 +146,38 @@
             letter-spacing: 1px;
         }
         
+        .social-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        
+        .social-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .social-pill:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .social-pill.roblox-pill {
+            background: rgba(0, 0, 0, 0.35);
+        }
+        
         .linktree-simple {
             margin-top: 20px;
             text-align: center;
@@ -971,6 +1003,22 @@
                 </a>
             </div>
             
+            <div class="social-row">
+                <a href="https://www.facebook.com/lazyminday" target="_blank" rel="noopener noreferrer" class="social-pill">
+                    <i class="fab fa-facebook-f"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.instagram.com/lazyminday/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.roblox.com/games/109383137231872/Thailand" target="_blank" rel="noopener noreferrer" class="social-pill roblox-pill">
+                    <i class="fas fa-gamepad"></i>
+                    <span class="english">Play my Roblox game: Temple Fair Thailand</span>
+                    <span class="thai">เล่นเกม Roblox ของมิน: งานวัด Thailand</span>
+                </a>
+            </div>
+            
             <div class="linktree-simple">
                 <a href="https://linktr.ee/lazyminday" target="_blank">
                     <i class="fas fa-link"></i>
@@ -1428,8 +1476,8 @@
             <div class="social-links">
                 <a href="http://tiktok.com/@lazyminday" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
                 <a href="https://www.youtube.com/@LAZYMINDAY" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                <a href="https://www.instagram.com/lazyminday" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="http://facebook.com/lazyminday" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/lazyminday/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/lazyminday" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                 <a href="https://discord.com/invite/Bc8nRCXzSk" target="_blank" aria-label="Discord"><i class="fab fa-discord"></i></a>
                 <a href="https://line.me/ti/p/worawitwana" target="_blank" aria-label="LINE"><i class="fab fa-line"></i></a>
             </div>
